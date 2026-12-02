@@ -2,6 +2,14 @@
 🚀 Coding and Data Science Learning Resources
 This repository serves as a collection of detailed notes and resources for key areas in Computer Science, focusing on Python Programming and Data Structures and Algorithms (DSA).
 
+## 🚀 Featured Projects
+
+### 📊 Data Science Hub
+A centralized learning platform for Data Science students, providing structured roadmaps, curated YouTube playlists, notes, and free courses.
+
+🔗 **[Live Demo](https://data-science-learner.netlify.app/)**
+
+
 📂 Repository Contents
 The collection includes three main PDF documents:
 
