@@ -1,4 +1,4 @@
-# DATA-SCIENCE-
+# DATA-SCIENCE
 🚀 Coding and Data Science Learning Resources
 This repository serves as a collection of detailed notes and resources for key areas in Computer Science, focusing on Python Programming and Data Structures and Algorithms (DSA).
 
